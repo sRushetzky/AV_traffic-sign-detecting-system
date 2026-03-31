@@ -46,6 +46,7 @@ cd traffic-sign-detection
 
 Make sure Python **3.9+** is installed.
 
+### windows
 ```bash
 pip install ultralytics opencv-python torch torchvision easyocr transformers pillow
 ```
@@ -53,6 +54,14 @@ pip install ultralytics opencv-python torch torchvision easyocr transformers pil
 pip uninstall opencv-python-headless
 pip uninstall opencv-python
 pip install opencv-python
+```
+#### macOS
+```bash
+python3 -m pip install ultralytics opencv-python torch torchvision easyocr transformers pillow
+```
+```bash
+python3 -m pip uninstall opencv-python-headless opencv-python -y
+python3 -m pip install opencv-python
 ```
 ---
 
