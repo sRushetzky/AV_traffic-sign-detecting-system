@@ -103,8 +103,13 @@ traffic-sign-detection
 
 Run the program:
 
+### windows
 ```bash
 python main.py
+```
+### macOS
+```bash
+python3 main.py
 ```
 
 Menu:
