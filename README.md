@@ -48,7 +48,7 @@ cd traffic-sign-detection
 
 ### windows
 ```bash
-python -m venv venv
+py -3.9 -m venv venv
 venv\Scripts\activate
 ```
 #### macOS / Linux
