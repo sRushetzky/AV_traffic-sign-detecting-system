@@ -42,9 +42,21 @@ git clone https://github.com/YOUR_USERNAME/traffic-sign-detection.git
 cd traffic-sign-detection
 ```
 
-## 2. Install dependencies
+## 2. Setup Python Environment (Recommended)
 
-Make sure Python **3.9+** is installed.
+> ⚠️ This project is tested with Python 3.9
+
+### windows
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+#### macOS / Linux
+```bash
+python3.9 -m venv venv
+source venv/bin/activate
+```
+## 3. Install dependencies
 
 ### windows
 ```bash
@@ -55,7 +67,7 @@ pip uninstall opencv-python-headless
 pip uninstall opencv-python
 pip install opencv-python
 ```
-#### macOS
+#### macOS / Linux
 ```bash
 python3 -m pip install ultralytics opencv-python torch torchvision easyocr transformers pillow
 ```
@@ -141,6 +153,27 @@ Detection results are automatically saved to:
 outputs/images
 outputs/videos
 ```
+---
+
+# Troubleshooting
+
+### Python version issues
+Make sure you are using **Python 3.9**.  
+Newer versions (e.g. 3.12+) may cause compatibility issues with `torch` and `transformers`.
+
+---
+
+### macOS users
+Use `python3` instead of `python`.
+
+---
+
+### OpenCV errors
+If you encounter GUI issues, reinstall OpenCV:
+
+```bash
+pip uninstall opencv-python-headless opencv-python
+pip install opencv-python
 
 Each detection includes a bounding box, label, and confidence score.
 
